@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0354/b/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 菩提道次第論極略頌
+  edition:
+    short: b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B10/B10n0055.xml
+    old_id: B10n0055
+hash: sha256:a03ac633cb7174166e36733e19bf8b853ed5d5483a7a735fc84ce37232dfc45f
