@@ -14,9 +14,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6v0354_000.yaml, hash: 'sha256:a03ac633cb7174166e36733e19bf8b853ed5d5483a7a735fc84ce37232dfc45f'}
-  - {seq: 1, filename: KR6v0354_001.yaml, hash: 'sha256:00ee0f6328e928276bdbeb9368d79f330acd9fb020084ff7593c9fad40d38875'}
+  - {seq: 1, filename: KR6v0354_001.yaml, hash: 'sha256:39b89558a4b2a6b3ed9863ce9e928bf110d9ba5e5e5a99a910eeaf68e1e0a6c2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0354_001.markers.yaml, hash: 'sha256:ec12a9437a963d23943d70aca187e0b844a6c19ce1b6d25f243c91b6140bddeb'}
+  - {seq: 0, role: markers, filename: assets/KR6v0354_000.markers.yaml, hash: 'sha256:f278a6ed6dc8968078d97bf5ba3f004cd1113b305d8012785079d2da9e4791a1'}
+  - {seq: 1, role: markers, filename: assets/KR6v0354_001.markers.yaml, hash: 'sha256:2a23cb4ba083e1bad9a4b5f1ca602974439957443b00621066cf6c4012b4bfd9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -148,9 +149,6 @@ table_of_contents:
   label: 壬　願速得證金剛持
   type: mulu
   level: 1
-hash: sha256:9cbf614b89f93506a311c275a4a5b9edbd986d62f578ab250cf7215701dadb16
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:90f93fab6d7760a7aea1ab4cda632c3c433c382d27df4099da54fb2869042973
 editions:
 - short: B
